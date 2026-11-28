@@ -1,27 +1,26 @@
-<!-- Hi there 👋 -->
-<h2 align="center">🌷 I'm Shin-mie! 🌷</h2>
-<p align="center">
-  A curious Computer Science student 💻 <br>
-    ✿ ⁺ 🎀‧₊˚🩹⋆ ✩ <br>
+<div align="center">
+
+### 🌷 I'm Shin-mie! 🌷
+
+A curious Computer Science student 💻  
+✿ ˚ ༘ ೀ⋆｡˚ ⋆
+
+</div>
 
 ---
 
-### 🧁 About Me
-- 🎓 CS Student, Batangas State University
-- 💻 Currently learning: everything😭
-- 📖 Hobbies: drawing, painting
-- 🌱 Fun fact: "blushaholic"
+#### 🧁 About Me
+- 🎓 CS Student, **Batangas State University**
+- 💻 Currently learning: *everything* 🌎
+- 🎨 Hobbies: drawing, painting
+- 🌱 Fun fact: *"blushaholic"*
 
----
+#### 💌 Let's Connect!
+- 📫 Email: [sheashinmie04@gmail.com](mailto:sheashinmie04@gmail.com)
+- 📸 IG: [@shinmie](https://www.instagram.com/shinmie/)
 
-### 💖 Let's Connect!
-<p align="left">
-  💌 Email: sheashinmie04@gmail.com   
-  📸 IG: https://www.instagram.com/_shinmie/
-</p>
+<br>
 
----
-
-<p align="center">
-  salt air, alive within ‎*ੈ♡⸝⸝🪐༘⋆
-</p>
+<div align="center">
+  <sub>salt air, alive within ˚ ༘ ೀ⋆｡˚</sub>
+</div>
